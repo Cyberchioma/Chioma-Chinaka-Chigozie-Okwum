@@ -31,13 +31,23 @@ h3{font-size:1.1rem;line-height:1.4}
 .button{display:inline-block;padding:.55rem .95rem;border:1px solid var(--accent);border-radius:.3rem;text-decoration:none;font-weight:650}
 .button:first-child{background:var(--accent);color:white}
 .portrait{display:block;width:min(100%,250px);height:auto;border-radius:.5rem;justify-self:center}
+.typology{margin-top:1rem;padding:.75rem 1rem;border:1px solid var(--line);border-radius:.35rem}
+.typology summary{cursor:pointer;color:var(--accent);font-weight:650}
+.typology summary:focus-visible{outline:3px solid #93631f;outline-offset:4px}
+.typology-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem;margin-top:1rem}
+.typology ul{margin:.35rem 0 0;padding-left:1.2rem}
+.research-figure{margin:1rem 0 0}
+.research-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.35rem}
+.research-figure figcaption{margin-top:.65rem;font-size:.9rem;color:var(--muted)}
+.research-figure--metaphor{max-width:24rem}
 .research-question{margin-top:.9rem;color:var(--muted);max-width:28ch}
 .section{padding-block:clamp(2.5rem,6vw,4.8rem);border-top:1px solid var(--line)}
 .split{display:grid;grid-template-columns:1fr 2.15fr;gap:1.6rem 3rem}
 .entries article+article{margin-top:1.35rem;padding-top:1.35rem;border-top:1px solid var(--line)}
 .entries p{margin-top:.4rem;color:var(--muted)}
 .entries .meta{font-size:.9rem;color:var(--accent);font-weight:650;margin-top:.3rem}
-.entries .paper-link{display:inline-block;margin-top:.45rem}
+.entries .paper-link{margin-top:.45rem}
+.entries a.paper-link{display:inline-block}
 footer{background:#edf2ea;padding-block:2.7rem}
 footer .links{margin-top:.9rem}
 .skip{position:absolute;top:-5rem;background:white;padding:.5rem}
@@ -49,30 +59,82 @@ footer .links{margin-top:.9rem}
 <a class="skip" href="#main">Skip to content</a>
 <header id="top"><div class="wrap top">
 <a class="brand" href="#top">Chioma Chigozie-Okwum</a>
-<nav aria-label="Main navigation"><ul><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#service">CWP</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<nav aria-label="Main navigation"><ul><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#service">CWP</a></li><li><a href="#collaborate">Collaborate</a></li></ul></nav>
 </div></header>
 <main id="main">
 <section class="wrap hero" aria-labelledby="name">
 <div>
 <p class="kicker">Human–Computer Interaction · Human-Centered AI</p>
 <h1 id="name">Chioma Chigozie-Okwum</h1>
-<p class="intro">I study how people understand, question, and help shape the algorithmic systems they use. My doctoral research in computer science at Lehigh University develops ways for people to give feedback on the data and decisions behind these systems.</p>
-<div class="links"><a class="button" href="#research">Explore my research</a><a class="button" href="https://scholar.google.com/citations?user=HWPcLbcAAAAJ&amp;hl=en">Google Scholar</a></div>
+<p class="intro">I develop methods that help people without technical training shape the AI systems they use. My doctoral research at Lehigh University examined how to involve people in the co-design of data-driven algorithmic systems. I’m now building an interactive platform that helps people develop critical AI literacy through everyday examples.</p>
+<div class="links"><a class="button" href="#research">Explore my research</a><a class="button" href="https://scholar.google.com/citations?user=HWPcLbcAAAAJ&amp;hl=en">Google Scholar</a><a class="button" href="chioma-chigozie-okwum-cv.pdf" download>Download CV (PDF)</a></div>
 </div>
 <img class="portrait" src="chioma-portrait.jpg" alt="Portrait of Chioma Chigozie-Okwum" width="250" height="375">
 </section>
-<section id="research" class="wrap section split"><div><h2>Research</h2><p class="research-question">How can people help design an AI system when much of how it works is hidden from view?</p></div><div class="entries">
-<article><h3>Feedback on data-driven systems</h3><p>I developed a feedback typology that captures what people comment on and how they express it. I use it to study which kinds of feedback emerge during think-aloud sessions and what structured follow-up prompts help people articulate.</p></article>
-<article><h3>Critical AI literacy</h3><p>I study how metaphors and sketching can help people reason about what data a system uses, how it interprets that data, and whose needs its decisions serve.</p></article>
-<article><h3>Participatory AI design</h3><p>In collaboration with a legal nonprofit, I studied how staff made sense of a semantic search tool for their resource library and how their experiences could inform the tool’s design.</p></article>
-</div></section>
+<section id="research" class="wrap section split" aria-labelledby="research-heading">
+<div>
+<h2 id="research-heading">Research</h2>
+<p class="research-question">How can people help shape an algorithmic system when the data it uses and the decisions it makes are difficult to see?</p>
+</div>
+<div class="entries">
+<article>
+<h3>Designing ways for people to participate in AI co-design</h3>
+<p>My doctoral work focuses on participatory design of data-driven algorithmic systems (DDAS). I developed and studied ways to elicit feedback about the data and algorithms behind these systems. In one study, I examined how the visual rendering of an outlier-detection prototype shaped what participants felt comfortable questioning or suggesting. In a field collaboration with a legal nonprofit, I studied how staff could draw on their professional expertise to help shape a semantic search tool for their resource library.</p>
+</article>
+<article>
+<h3>Case study: Eliciting feedback on semantic search</h3>
+<p>I developed a feedback typology that classifies each contribution by what it addresses and how it is expressed. Mapping think-aloud feedback onto the typology helped us diagnose gaps in what the session elicited. We could see which topics and modes arose spontaneously and where we needed more structured follow-up.</p>
+<p>For example, think-aloud feedback included extensive descriptions of work practices and no coded feedback about ethics. A structured follow-up could ask directly who might benefit or face disadvantages, or invite participants to imagine how the tool might behave in another situation. Across the study, think-aloud covered 18 of 30 feedback types. Structured elicitation covered 27, including 10 that were absent from think-aloud.</p>
+<details class="typology">
+<summary>Explore the feedback typology</summary>
+<p>Six topics crossed with five modes give 30 possible feedback types. The topic tells us what the feedback is about. The mode tells us how the participant expresses it.</p>
+<div class="typology-grid">
+<div><h4>Topic (pertinence)</h4><ul>
+<li>Data and algorithms</li><li>User interface and experience</li><li>User practices and tasks</li><li>Ethics and societal implications</li><li>Research processes and relationships</li><li>Alternatives and competitors</li>
+</ul></div>
+<div><h4>Mode</h4><ul>
+<li>Suggestion or request</li><li>Question</li><li>Judgment or evaluation</li><li>Speculation</li><li>Narration or explanation</li>
+</ul></div>
+</div>
+<p><strong>Illustrative example.</strong> “Which document collections does the search tool index?” is a question about data and algorithms.</p>
+</details>
+<figure class="research-figure">
+<img src="research/feedback-prevalence.webp" width="2047" height="725" loading="lazy" alt="Two heatmaps compare feedback word counts by topic and mode. Think-aloud feedback is concentrated in descriptions of user practices. Structured elicitation shows feedback across more combinations, including all five modes for ethics.">
+<figcaption>Each cell shows the number of words coded for a topic–mode combination. Reading across the ethics row makes one gap visible: it had no coded words in think-aloud and appeared in all five modes during structured elicitation. <a href="research/feedback-prevalence.webp">View the heatmaps at full size</a>.</figcaption>
+</figure>
+</article>
+<article>
+<h3>Identifying barriers and testing critical AI literacy scaffolds</h3>
+<p>Even with structured prompts, participants sometimes deferred to technical experts or shifted the conversation toward more familiar features, such as the interface, when asked about data and algorithms. I studied these barriers and introduced metaphors and sketching activities to help participants reason about what the system was doing, question its assumptions, and articulate what they wanted it to do differently.</p>
+<figure class="research-figure research-figure--metaphor">
+<img src="research/outlier-metaphor.webp" width="1313" height="1408" loading="lazy" alt="Overhead illustration of a town square, with people gathered in groups and two isolated individuals circled as potential outliers.">
+<figcaption>In this outlier-detection metaphor, people gather in groups in a town square. Isolated individuals prompt a question about the model: how close together must points be, and how many does it take to form a cluster?</figcaption>
+</figure>
+</article>
+<article>
+<p class="kicker">In development</p>
+<h3>An interactive platform for critical AI literacy</h3>
+<p>I’m developing an interactive learning platform that adapts these scaffolds for everyday encounters with AI. It uses familiar scenarios, such as social media recommendations, to help learners ask what signals a system might use, think through how it affects their choices, and articulate what they would change. I’m designing the platform with accessibility in mind, with particular attention to older adults and people with disabilities.</p>
+</article>
+</div>
+</section>
 <section id="publications" class="wrap section split"><h2>Selected publications</h2><div class="entries">
 <article><h3>Artful reconfiguration: Decoupling novelty and design in a computer-saturated world</h3><p>R. Steup, Chioma Chigozie-Okwum, A. Gavade, and Eric P. S. Baumer</p><p class="meta">ACM CSCW · 2026</p><a class="paper-link" href="https://doi.org/10.1145/3816900">Read the CSCW paper</a></article>
 <article><h3>“It looks like someone just threw random dots on a dot plot”: User response to sketchy rendering styles for data-driven algorithmic systems</h3><p>Chioma Chigozie-Okwum and Eric P. S. Baumer</p><p class="meta">AfriCHI · 2025</p><a class="paper-link" href="https://doi.org/10.1145/3757232.3757234">Read the AfriCHI paper</a></article>
 <article><h3>Two forms of critical AI literacy and why they matter for farming communities</h3><p>Chioma Chigozie-Okwum, A. Jauhar, and E. Jones-Garcia</p><p class="meta">International Food Policy Research Institute · 2026 · Public scholarship</p><a class="paper-link" href="https://www.ifpri.org/blog/two-forms-of-critical-ai-literacy-and-why-they-matter-for-farming-communities/">Read the IFPRI blog post</a></article>
 </div></section>
 <section id="teaching" class="wrap section split"><h2>Teaching</h2><div class="entries">
-<article><h3>Computing Ethics · Lehigh University</h3><p>I taught CSE 252 in Fall 2025 and Fall 2026. I developed short, scaffolded in-class writing activities that help students move from an initial position to a reasoned argument by applying an ethical framework and considering counterarguments.</p><p class="meta">Outstanding Teaching Contribution Award and Education Innovation Award · 2026</p></article>
+<article>
+<p class="kicker">CSE 252 Computing Ethics · Lehigh University</p>
+<h3>In-Class Writing for Ethical Reasoning</h3>
+<p>I developed this activity to help students turn an initial opinion into an evidence-based ethical argument. It began as a grant-funded Pop-Up Writing pilot in Fall 2025 and became a graded part of Computing Ethics in Fall 2026.</p>
+<p>In the first activity, students consider whether maximizing engagement is an ethical design goal for social media platforms. They take a position, identify evidence, apply an ethical framework, respond to a counterargument, and consider who benefits and who bears the costs. They leave class with a working thesis for a longer position paper.</p>
+<ul class="links paper-link">
+<li><a href="teaching/in-class-writing-worksheets.docx" download>Download four worksheets and rubrics (Word)</a></li>
+<li><a href="teaching/in-class-writing-slides.pptx" download>Download the Activity 1 slides (PowerPoint)</a></li>
+</ul>
+<p class="meta">Outstanding Teaching Contribution Award and Education Innovation Award · 2026</p>
+</article>
 <article><h3>Computer Science · Spiritan University</h3><p>As a lecturer, I taught undergraduate courses in programming, human–computer interaction, software engineering, cybersecurity, and information systems. I also supervised final-year computing projects.</p></article>
 </div></section>
 <section id="service" class="wrap section split" aria-labelledby="cwp-heading">
@@ -84,6 +146,15 @@ footer .links{margin-top:.9rem}
 </div>
 </section>
 </main>
-<footer id="contact"><div class="wrap split"><h2>Contact</h2><div><p>For research collaborations, teaching inquiries, or speaking invitations, reach me by email.</p><ul class="links"><li><a href="mailto:ccc322@lehigh.edu">ccc322@lehigh.edu</a></li><li><a href="https://www.linkedin.com/in/cyberchioma/">LinkedIn</a></li><li><a href="https://scholar.google.com/citations?user=HWPcLbcAAAAJ&amp;hl=en">Google Scholar</a></li></ul></div></div></footer>
+<section id="collaborate" class="wrap section split" aria-labelledby="collaboration-heading">
+<h2 id="collaboration-heading">Work with me</h2>
+<div class="entries">
+<article><h3>Participatory AI research and design</h3><p>I’m interested in working with researchers, nonprofits, and teams developing data-driven systems. If you’re building or evaluating a system, we can explore how to involve the people who use it in decisions about its data, algorithms, and role in their work.</p></article>
+<article><h3>Accessible critical AI literacy</h3><p>I’m looking to connect with libraries, senior centers, disability advocacy organizations, and accessibility researchers to help shape my interactive learning platform. We could co-design activities around everyday AI, review prototypes for accessibility, or explore a small pilot with your community.</p></article>
+<article><h3>Teaching and student projects</h3><p>I welcome conversations with educators about adapting critical AI literacy activities for their courses and with faculty or community partners about developing student capstone projects.</p></article>
+<article><p>Tell me who you work with, what you’re exploring, and where you see room to collaborate.</p><a class="paper-link" href="mailto:ccc322@lehigh.edu?subject=Collaboration%20inquiry">Email me about collaborating</a></article>
+</div>
+</section>
+<footer id="contact"><div class="wrap split"><h2>Contact</h2><div><p>For speaking invitations or general inquiries, reach me by email.</p><ul class="links"><li><a href="mailto:ccc322@lehigh.edu">ccc322@lehigh.edu</a></li><li><a href="https://www.linkedin.com/in/cyberchioma/">LinkedIn</a></li><li><a href="https://scholar.google.com/citations?user=HWPcLbcAAAAJ&amp;hl=en">Google Scholar</a></li></ul></div></div></footer>
 </body>
 </html>
