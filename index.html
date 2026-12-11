@@ -21,7 +21,7 @@ nav a{color:var(--ink);font-size:.9rem;text-decoration:none}
 nav a:hover{text-decoration:underline}
 h1,h2,h3,p{margin:0}
 h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;line-height:1.04}
-h1{font-size:clamp(2.8rem,8vw,5.65rem);margin-block:.7rem 1.4rem}
+h1{font-size:clamp(1.65rem,4.2vw,3.15rem);margin-block:.7rem 1.4rem}
 h2{font-size:clamp(2.35rem,5vw,3.8rem)}
 h3{font-size:1.1rem;line-height:1.4}
 .kicker{font-size:.875rem;font-weight:700;color:var(--accent);letter-spacing:.095em;text-transform:uppercase}
@@ -30,9 +30,8 @@ h3{font-size:1.1rem;line-height:1.4}
 .hero .links{margin-top:1.65rem}
 .button{display:inline-block;padding:.55rem .95rem;border:1px solid var(--accent);border-radius:.3rem;text-decoration:none;font-weight:650}
 .button:first-child{background:var(--accent);color:white}
-aside{padding:clamp(1.55rem,4vw,3rem);background:var(--dark);color:white;border-radius:.5rem}
-aside .kicker{color:var(--lime)}
-aside p:last-child{font:clamp(1.85rem,3.4vw,3.05rem)/1.15 Georgia,serif;margin-top:1.25rem}
+.portrait{display:block;width:min(100%,250px);height:auto;border-radius:.5rem;justify-self:center}
+.research-question{margin-top:.9rem;color:var(--muted);max-width:28ch}
 .section{padding-block:clamp(2.5rem,6vw,4.8rem);border-top:1px solid var(--line)}
 .split{display:grid;grid-template-columns:1fr 2.15fr;gap:1.6rem 3rem}
 .entries article+article{margin-top:1.35rem;padding-top:1.35rem;border-top:1px solid var(--line)}
@@ -43,40 +42,47 @@ footer{background:#edf2ea;padding-block:2.7rem}
 footer .links{margin-top:.9rem}
 .skip{position:absolute;top:-5rem;background:white;padding:.5rem}
 .skip:focus{top:.25rem}
-@media(max-width:700px){.top{align-items:flex-start;flex-direction:column}.hero,.split{grid-template-columns:1fr}.wrap{width:calc(100% - 2rem)}.hero{gap:2rem}nav ul{gap:.5rem 1rem}}
+@media(max-width:700px){h1{font-size:clamp(1.55rem,7vw,2.8rem)}.top{align-items:flex-start;flex-direction:column}.hero,.split{grid-template-columns:1fr}.wrap{width:calc(100% - 2rem)}.hero{gap:2rem}nav ul{gap:.5rem 1rem}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header id="top"><div class="wrap top">
 <a class="brand" href="#top">Chioma Chigozie-Okwum</a>
-<nav aria-label="Main navigation"><ul><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#service">Service</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<nav aria-label="Main navigation"><ul><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#service">CWP</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 <section class="wrap hero" aria-labelledby="name">
 <div>
 <p class="kicker">Human–Computer Interaction · Human-Centered AI</p>
-<h1 id="name">Chioma<br>Chigozie-Okwum</h1>
+<h1 id="name">Chioma Chigozie-Okwum</h1>
 <p class="intro">I study how people understand, question, and help shape the algorithmic systems they use. My doctoral research in computer science at Lehigh University develops ways for people to give feedback on the data and decisions behind these systems.</p>
 <div class="links"><a class="button" href="#research">Explore my research</a><a class="button" href="https://scholar.google.com/citations?user=HWPcLbcAAAAJ&amp;hl=en">Google Scholar</a></div>
 </div>
-<aside aria-label="Research question"><p class="kicker">A question behind my work</p><p>How can people help design an AI system when much of how it works is hidden from view?</p></aside>
+<img class="portrait" src="chioma-portrait.jpg" alt="Portrait of Chioma Chigozie-Okwum" width="250" height="375">
 </section>
-<section id="research" class="wrap section split"><h2>Research</h2><div class="entries">
+<section id="research" class="wrap section split"><div><h2>Research</h2><p class="research-question">How can people help design an AI system when much of how it works is hidden from view?</p></div><div class="entries">
 <article><h3>Feedback on data-driven systems</h3><p>I developed a feedback typology that captures what people comment on and how they express it. I use it to study which kinds of feedback emerge during think-aloud sessions and what structured follow-up prompts help people articulate.</p></article>
 <article><h3>Critical AI literacy</h3><p>I study how metaphors and sketching can help people reason about what data a system uses, how it interprets that data, and whose needs its decisions serve.</p></article>
 <article><h3>Participatory AI design</h3><p>In collaboration with a legal nonprofit, I studied how staff made sense of a semantic search tool for their resource library and how their experiences could inform the tool’s design.</p></article>
 </div></section>
 <section id="publications" class="wrap section split"><h2>Selected publications</h2><div class="entries">
-<article><h3>Artful reconfiguration: Decoupling novelty and design in a computer-saturated world</h3><p>R. Steup, Chioma Chigozie-Okwum, A. Gavade, and Eric P. S. Baumer</p><p class="meta">ACM CSCW · 2026</p></article>
+<article><h3>Artful reconfiguration: Decoupling novelty and design in a computer-saturated world</h3><p>R. Steup, Chioma Chigozie-Okwum, A. Gavade, and Eric P. S. Baumer</p><p class="meta">ACM CSCW · 2026</p><a class="paper-link" href="https://doi.org/10.1145/3816900">Read the CSCW paper</a></article>
 <article><h3>“It looks like someone just threw random dots on a dot plot”: User response to sketchy rendering styles for data-driven algorithmic systems</h3><p>Chioma Chigozie-Okwum and Eric P. S. Baumer</p><p class="meta">AfriCHI · 2025</p><a class="paper-link" href="https://doi.org/10.1145/3757232.3757234">Read the AfriCHI paper</a></article>
-<article><h3>Two forms of critical AI literacy and why they matter for farming communities</h3><p>Chioma Chigozie-Okwum, A. Jauhar, and E. Jones-Garcia</p><p class="meta">International Food Policy Research Institute · 2026 · Public scholarship</p></article>
+<article><h3>Two forms of critical AI literacy and why they matter for farming communities</h3><p>Chioma Chigozie-Okwum, A. Jauhar, and E. Jones-Garcia</p><p class="meta">International Food Policy Research Institute · 2026 · Public scholarship</p><a class="paper-link" href="https://www.ifpri.org/blog/two-forms-of-critical-ai-literacy-and-why-they-matter-for-farming-communities/">Read the IFPRI blog post</a></article>
 </div></section>
 <section id="teaching" class="wrap section split"><h2>Teaching</h2><div class="entries">
 <article><h3>Computing Ethics · Lehigh University</h3><p>I taught CSE 252 in Fall 2025 and Fall 2026. I developed short, scaffolded in-class writing activities that help students move from an initial position to a reasoned argument by applying an ethical framework and considering counterarguments.</p><p class="meta">Outstanding Teaching Contribution Award and Education Innovation Award · 2026</p></article>
 <article><h3>Computer Science · Spiritan University</h3><p>As a lecturer, I taught undergraduate courses in programming, human–computer interaction, software engineering, cybersecurity, and information systems. I also supervised final-year computing projects.</p></article>
 </div></section>
-<section id="service" class="wrap section split"><h2>Service</h2><div class="entries"><article><h3>Coalition for Women Professionals</h3><p>I founded the Coalition for Women Professionals to support women through mentorship, professional development, and scholarly exchange.</p></article></div></section>
+<section id="service" class="wrap section split" aria-labelledby="cwp-heading">
+<div><p class="kicker">Professional service</p><h2 id="cwp-heading">Coalition for Women Professionals</h2></div>
+<div class="entries">
+<article><h3>Founder and President</h3><p>I founded the Coalition for Women Professionals (CWP) to create opportunities for women to share their research, build professional networks, and learn from one another. As president, I lead the coalition’s work in mentorship, professional development, and scholarly exchange.</p></article>
+<article><h3>African Women Reimagining the Future</h3><p class="meta">Inaugural CWP Virtual Conference · November 30, 2026</p><p>I led the organizing team for our inaugural conference, themed <em>African Women Reimagining the Future: Collective Solutions for Contemporary Challenges</em>. The conference drew more than 200 registrations and featured 47 papers. Nine parallel sessions brought together work on topics including AI and digital futures, governance and social justice, education, health, and agriculture.</p><p>Dr. Mary Linda Vivian Onuoha, IHM, delivered the keynote on African women writers and the futures they imagine. Rev. Fr. Chukwudi Chinaka presented the lead paper on reimagining African women’s leadership.</p></article>
+<article><h3>Published Book of Abstracts</h3><p>The conference’s published volume collects research from across the program. We also established a pathway for authors to revise and submit their papers for review and possible publication in a special issue of the <em>Transdisciplinary Agora for Future Discussions Journal</em>.</p><a class="paper-link" href="https://doi.org/10.5281/zenodo.23923529">Read the CWP 2026 Book of Abstracts</a></article>
+</div>
+</section>
 </main>
 <footer id="contact"><div class="wrap split"><h2>Contact</h2><div><p>For research collaborations, teaching inquiries, or speaking invitations, reach me by email.</p><ul class="links"><li><a href="mailto:ccc322@lehigh.edu">ccc322@lehigh.edu</a></li><li><a href="https://www.linkedin.com/in/cyberchioma/">LinkedIn</a></li><li><a href="https://scholar.google.com/citations?user=HWPcLbcAAAAJ&amp;hl=en">Google Scholar</a></li></ul></div></div></footer>
 </body>
